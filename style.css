@@ -1,0 +1,33 @@
+#result {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #f8fafc;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 15px #dce3ef;
+}
+
+#result h2 {
+    text-align: center;
+    color: #10234f;
+    margin-bottom: 25px;
+}
+
+#result h3 {
+    color: #1d4ed8;
+    margin: 18px 0 10px;
+}
+
+#result p {
+    line-height: 1.8;
+    color: #334155;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #result {
+        margin: 20px 10px;
+        padding: 18px;
+    }
+}
