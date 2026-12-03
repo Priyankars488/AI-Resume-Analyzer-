@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeIQ - AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>ResumeIQ</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#features">Features</a>
+            <a href="#upload">Analyze Resume</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <h1>Build a Stronger Resume with AI</h1>
+
+        <p>
+            Analyze your resume, discover your skills
+            and improve your chances of getting hired.
+        </p>
+
+        <a href="#upload" class="main-btn">
+            Analyze Your Resume
+        </a>
+
+    </section>
+
+    <section class="features" id="features">
+
+        <h2>Our Features</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>ATS Score</h3>
+                <p>Check your resume compatibility score.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Skill Analysis</h3>
+                <p>Identify your technical and professional skills.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Job Matching</h3>
+                <p>Compare your resume with job descriptions.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="upload-section" id="upload">
+
+        <h2>Upload Your Resume</h2>
+
+        <p>Choose your resume in PDF format.</p>
+
+        <input type="file" id="resume" accept=".pdf">
+
+        <button onclick="analyzeResume()">
+            Analyze Resume
+        </button>
+<div class="job-section">
+    <h2>Job Description Matching</h2>
+
+    <textarea
+        id="jobDescription"
+        placeholder="Paste your job description here..."
+        rows="6">
+    </textarea>
+
+    <button onclick="matchJob()">
+        Match My Resume
+    </button>
+
+    <div id="jobResult"></div>
+</div>
+
+<div id="result"></div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 ResumeIQ | AI-Powered Resume Analyzer</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
